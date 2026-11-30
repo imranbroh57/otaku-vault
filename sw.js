@@ -6,7 +6,7 @@
 //  - network-first with cache fallback for page navigations
 //  - network-only for API calls (AniList / Firebase are POST or cross-origin)
 
-const CACHE_NAME = 'otaku-vault-v22';
+const CACHE_NAME = 'otaku-vault-v23';
 const APP_SHELL = [
   './',
   './index.html',

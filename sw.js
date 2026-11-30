@@ -6,7 +6,7 @@
 //  - network-first with cache fallback for page navigations
 //  - network-only for API calls (AniList / Firebase are POST or cross-origin)
 
-const CACHE_NAME = 'otaku-vault-v17';
+const CACHE_NAME = 'otaku-vault-v18';
 const APP_SHELL = [
   './',
   './index.html',
@@ -15,6 +15,13 @@ const APP_SHELL = [
   './icon-192.png',
   './icon-512.png',
   './welcome-voice.mp3',
+  './pet-idle.webp',
+  './pet-blink.webp',
+  './pet-wave.webp',
+  './pet-waveblink.webp',
+  './pet-lie-a.webp',
+  './pet-lie-b.webp',
+  './pet-pat-anim.webp',
   './favicon.png'
 ];
 
